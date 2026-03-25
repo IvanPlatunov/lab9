@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Visited cities</title>
+    <script type="text/javascript" src="/static/update.js"></script>
+    <link href="static/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <h1>Visited cities list</h1>
+    <h3>Add visited city:</h3>
+    <form>
+        <div>
+            <input type="text" name="city" id="city">
+            <label for="city">City</label>
+        </div>
+        <div>
+            <input type="date" name="visit_date" id="visit_date">
+            <label for="visit_date">Date of visiting</label>
+        </div>
+    </form>
+    <button onclick="add_city()">Add</button>
+    <button onclick="clear_all()">Clear All</button>
+    <button onclick="clear_last()">Clear Last</button>
+    <ul>
+        {% for city in city_list %}
+        <div>
+            <div>{{city["city_name"]}}</div>
+            <div>{{city["visit_date"]}}</div>
+        </div>
+    </ul>
+</body>
+
+</html>
