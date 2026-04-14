@@ -12,22 +12,22 @@
 <body>
     <h1>Visited cities list</h1>
     <h3>Add visited city:</h3>
-    <div id = "flexCont">
-    <form>
-        <div>
-            <input type="text" name="city" id="city">
-            <label for="city">City</label>
-        </div>
-        <div>
-            <input type="date" name="visit_date" id="visit_date">
-            <label for="visit_date">Date of visiting</label>
-        </div>
-    </form>
+    <div id="flexCont">
+        <form>
+            <div>
+                <input type="text" name="city" id="city">
+                <label for="city">City</label>
+            </div>
+            <div>
+                <input type="date" name="visit_date" id="visit_date">
+                <label for="visit_date">Date of visiting</label>
+            </div>
+        </form>
         <button onclick="add_city()">Add</button>
         <button onclick="clear_all()">Clear All</button>
         <button onclick="clear_last()">Clear Last</button>
     </div>
-    <ul>
+    <ul id="cities_list">
         {% for city in city_list %}
         <li>
             <div>{{city["city_name"]}}</div>
