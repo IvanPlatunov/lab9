@@ -4,16 +4,15 @@
 <head>
     <meta charset="utf-8">
     <title>Visited cities</title>
-    <script type="text/javascript"
-        src="C:\Users\Asus Notebook\OneDrive\Рабочий стол\Labs\py_labs\lab9\static\update.js"></script>
-    <link href="C:\Users\Asus Notebook\OneDrive\Рабочий стол\Labs\py_labs\lab9\static\style.css" rel="stylesheet">
+    <script type="text/javascript" src="/static/update.js"></script>
+    <link href="/static/style.css" rel="stylesheet">
 </head>
 
 <body>
     <h1>Visited cities list</h1>
     <h3>Add visited city:</h3>
     <div id="flexCont">
-        <form>
+        <div>
             <div>
                 <input type="text" name="city" id="city">
                 <label for="city">City</label>
@@ -22,16 +21,16 @@
                 <input type="date" name="visit_date" id="visit_date">
                 <label for="visit_date">Date of visiting</label>
             </div>
-        </form>
-        <button onclick="add_city()">Add</button>
-        <button onclick="clear_all()">Clear All</button>
-        <button onclick="clear_last()">Clear Last</button>
+        </div>
+        <button type="button" onclick="add_city()">Add</button>
+        <button type="button" onclick="clear_all()">Clear All</button>
+        <button type="button" onclick="clear_last()">Clear Last</button>
     </div>
     <ul id="cities_list">
-        {% for city in city_list %}
+        {% for city in cities_list %}
         <li>
             <div>{{city["city_name"]}}</div>
-            <div>{{city["visit_date"]}}</div>
+            <div>{{city["date"]}}</div>
         </li>
         {% endfor %}
     </ul>

@@ -14,12 +14,10 @@ h1, h3 {
 h3 {
     border-bottom: 1px solid black;
 }
-form {
+#flexCont {
     width:30%;
     margin: 5px 5px 5px 20%;
     padding: 10px 5px;
-}
-#flexCont {
     align-items: center;
     display: flex;
     flex-wrap: wrap;
